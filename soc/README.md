@@ -32,6 +32,11 @@
 ### msm8998
 - Qualcomm Snapdragon 835 `msm8998`
 
+### sdm660
+- Qualcomm Snapdragon 630 `sdm630`
+- Qualcomm Snapdragon 636 `sdm636`
+- Qualcomm Snapdragon 660 `sdm660` `sda660`
+
 ### sdm670
 - Qualcomm Snapdragon 670 `sdm670`
 - Qualcomm Snapdragon 710 `sdm710`

@@ -1,0 +1,9 @@
+service vendor.diag-router /vendor/bin/diag-router
+    class core
+    user root
+    group system
+    stdio_to_kmsg
+    disabled
+
+on boot && property:ro.vendor.qcom.soc.enable_modem_services=1
+    start vendor.diag-router

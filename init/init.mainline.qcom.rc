@@ -58,7 +58,7 @@ service vendor.qseecomd /vendor/bin/qseecomd
     user root
     group root
 
-on post-fs
+on post-fs && property:ro.vendor.qcom.soc.disable_qseecomd!=1
     start vendor.qseecomd
 
 # Remoteproc

@@ -1,0 +1,35 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Firmware
+PRODUCT_PACKAGES += \
+    firmware_ath10k_WCN3990_hw1.0_board-2.bin \
+    firmware_ath10k_WCN3990_hw1.0_firmware-5.bin \
+    linux_firmware_qcom-a530
+
+# Graphics (Adreno 508/512: pre-Turnip, OpenGL ES 3.2 only)
+TARGET_MESA_SUPPORTS_VULKAN := false
+
+# Init
+PRODUCT_PACKAGES += \
+    init.mainline.qcom.sdm660.rc
+
+# Modem
+PRODUCT_PACKAGES += \
+    diag-router \
+    diag-router.rc \
+    pd-mapper \
+    pd-mapper.rc \
+    rmtfs \
+    rmtfs.rc \
+    tqftpserv \
+    tqftpserv.rc
+
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.qcom.soc.enable_modem_services=1
+
+# QRTR
+PRODUCT_PACKAGES += \
+    qrtr-cfg

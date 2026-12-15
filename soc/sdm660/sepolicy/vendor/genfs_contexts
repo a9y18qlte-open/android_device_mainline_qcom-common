@@ -1,0 +1,7 @@
+# Remoteproc
+genfscon sysfs /devices/platform/soc@0/4080000.remoteproc/remoteproc/remoteproc		u:object_r:vendor_sysfs_remoteproc:s0
+genfscon sysfs /devices/platform/soc@0/15700000.remoteproc/remoteproc/remoteproc	u:object_r:vendor_sysfs_remoteproc:s0
+genfscon sysfs /devices/platform/soc@0/1a300000.remoteproc/remoteproc/remoteproc	u:object_r:vendor_sysfs_remoteproc:s0
+
+# Rmtfs
+genfscon sysfs /devices/platform/85e00000.memory/rmtfs					u:object_r:vendor_sysfs_rmtfs:s0

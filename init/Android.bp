@@ -4,6 +4,13 @@
 //
 
 prebuilt_etc {
+    name: "diag-router.rc",
+    src: "diag-router.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.mainline.qcom.rc",
     src: "init.mainline.qcom.rc",
     sub_dir: "init/hw",
