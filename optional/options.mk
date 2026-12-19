@@ -75,6 +75,9 @@ TARGET_USES_POWEROFF_ALARM ?= true
 # Time
 TARGET_USES_TIMEKEEP ?= true
 
+# Wi-Fi
+TARGET_USES_LINUX_FIRMWARE_WCN3990_BOARD_DATA ?= true
+
 ##### Inherits #####
 
 # Inherit from mainline/qcom-common-ext

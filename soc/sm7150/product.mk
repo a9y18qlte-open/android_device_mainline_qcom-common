@@ -13,9 +13,13 @@ PRODUCT_PACKAGES += \
 
 # Firmware
 PRODUCT_PACKAGES += \
-    firmware_ath10k_WCN3990_hw1.0_board-2.bin \
     firmware_ath10k_WCN3990_hw1.0_firmware-5.bin \
     linux_firmware_qcom-a630
+
+ifeq ($(TARGET_USES_LINUX_FIRMWARE_WCN3990_BOARD_DATA),true)
+PRODUCT_PACKAGES += \
+    firmware_ath10k_WCN3990_hw1.0_board-2.bin
+endif
 
 # Init
 PRODUCT_PACKAGES += \
