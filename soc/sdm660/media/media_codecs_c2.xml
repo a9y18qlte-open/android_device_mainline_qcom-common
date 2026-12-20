@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<MediaCodecs>
+   <Encoders>
+       <MediaCodec name="c2.v4l2.avc.encoder" type="video/avc">
+           <Limit name="size" min="96x96" max="4096x2176" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-1036800" />
+           <Limit name="bitrate" range="1-100000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Limit name="performance-point-3840x2160" range="30-30" />
+       </MediaCodec>
+   </Encoders>
+</MediaCodecs>
