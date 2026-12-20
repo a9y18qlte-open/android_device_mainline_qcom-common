@@ -50,8 +50,10 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,libion,legacy_impl,$(TARGET_QCOM_SOC_FAMILY_DOWNSTREAM_IS_PRE_GKI))
 
 # Media
+ifneq ($(TARGET_PROVIDES_MEDIA_PROFILES),true)
 PRODUCT_PACKAGES += \
     media_profiles.xml
+endif
 
 # Mountpoint
 ifeq ($(SOONG_CONFIG_mainline_qcom_common_path_hardware_qcom_caf_common_is_absent),true)
