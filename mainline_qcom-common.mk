@@ -50,7 +50,9 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,libion,legacy_impl,$(TARGET_QCOM_SOC_FAMILY_DOWNSTREAM_IS_PRE_GKI))
 
 # Media
-ifneq ($(TARGET_PROVIDES_MEDIA_PROFILES),true)
+ifeq ($(TARGET_PROVIDES_MEDIA_PROFILES),true)
+$(call soong_config_set_bool,mainline_qcom_common,target_provides_media_profiles,true)
+else
 PRODUCT_PACKAGES += \
     media_profiles.xml
 endif

@@ -8,4 +8,8 @@ prebuilt_etc {
     src: "media_profiles.xml",
     filename: "media_profiles_V1_0.xml",
     vendor: true,
+    enabled: select(soong_config_variable("mainline_qcom_common", "target_provides_media_profiles"), {
+        true: false,
+        default: true,
+    }),
 }
