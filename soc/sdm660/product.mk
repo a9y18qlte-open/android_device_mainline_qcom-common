@@ -25,7 +25,13 @@ ifeq ($(TARGET_MEDIA_C2_HAL),v4l2_codec2)
 PRODUCT_COPY_FILES += \
     $(MAINLINE_QCOM_COMMON_SOC_PATH)/media/media_codecs_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2.xml
 
+# The apps allocate the input buffers of secure decoders, through the system variant.
+PRODUCT_PACKAGES += \
+    libc2plugin_store
+
 PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.v4l2_codec2.decode_concurrent_instances=4 \
+    ro.vendor.v4l2_codec2.decoder.supported.h264.secure=true \
     ro.vendor.v4l2_codec2.encode_concurrent_instances=4 \
     ro.vendor.v4l2_codec2.encoder.output_mmap=true \
     ro.vendor.v4l2_codec2.encoder.supported.h264=true

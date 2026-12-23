@@ -12,4 +12,18 @@
            <Limit name="performance-point-3840x2160" range="30-30" />
        </MediaCodec>
    </Encoders>
+
+   <Decoders>
+       <MediaCodec name="c2.v4l2.avc.decoder.secure" type="video/avc">
+           <Limit name="size" min="96x96" max="1920x1088" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-489600" />
+           <Limit name="bitrate" range="1-62500000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Feature name="adaptive-playback" />
+           <Feature name="secure-playback" required="true" />
+       </MediaCodec>
+   </Decoders>
 </MediaCodecs>
