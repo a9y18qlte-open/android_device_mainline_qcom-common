@@ -63,6 +63,15 @@ phony {
 }
 
 phony {
+    name: "hexagonrpcd_adsp_audiopd_phony",
+    required: [
+        "hexagonrpcd",
+        "hexagonrpcd-adsp-audiopd.rc",
+        "vendor_etc_hexagonrpcd-root_dsp_symlink",
+    ],
+}
+
+phony {
     name: "hexagonrpcd_adsp_rootpd_phony",
     required: [
         "hexagonrpcd-adsp-rootpd.rc",
