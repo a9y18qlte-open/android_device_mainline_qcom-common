@@ -11,9 +11,57 @@
            <Limit name="performance-point-1920x1080" range="60-60" />
            <Limit name="performance-point-3840x2160" range="30-30" />
        </MediaCodec>
+       <MediaCodec name="c2.v4l2.hevc.encoder" type="video/hevc">
+           <Limit name="size" min="96x96" max="4096x2176" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-1036800" />
+           <Limit name="bitrate" range="1-100000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Limit name="performance-point-3840x2160" range="30-30" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.vp8.encoder" type="video/x-vnd.on2.vp8">
+           <Limit name="size" min="96x96" max="1920x1088" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-244800" />
+           <Limit name="bitrate" range="1-40000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="30-30" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.mpeg4.encoder" type="video/mp4v-es">
+           <Limit name="size" min="96x96" max="1920x1088" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-244800" />
+           <Limit name="bitrate" range="1-40000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="30-30" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.h263.encoder" type="video/3gpp">
+           <Limit name="size" min="96x96" max="864x480" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-48600" />
+           <Limit name="bitrate" range="1-2000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-720x480" range="30-30" />
+       </MediaCodec>
    </Encoders>
 
    <Decoders>
+       <MediaCodec name="c2.v4l2.avc.decoder" type="video/avc">
+           <Limit name="size" min="96x96" max="4096x2176" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-1036800" />
+           <Limit name="bitrate" range="1-100000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Limit name="performance-point-3840x2160" range="30-30" />
+           <Feature name="adaptive-playback" />
+       </MediaCodec>
        <MediaCodec name="c2.v4l2.avc.decoder.secure" type="video/avc">
            <Limit name="size" min="96x96" max="1920x1088" />
            <Limit name="alignment" value="2x2" />
@@ -24,6 +72,90 @@
            <Limit name="performance-point-1920x1080" range="60-60" />
            <Feature name="adaptive-playback" />
            <Feature name="secure-playback" required="true" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.hevc.decoder" type="video/hevc">
+           <Limit name="size" min="96x96" max="4096x2176" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-1036800" />
+           <Limit name="bitrate" range="1-100000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Limit name="performance-point-3840x2160" range="30-30" />
+           <Feature name="adaptive-playback" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.hevc.decoder.secure" type="video/hevc">
+           <Limit name="size" min="96x96" max="1920x1088" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-489600" />
+           <Limit name="bitrate" range="1-40000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Feature name="adaptive-playback" />
+           <Feature name="secure-playback" required="true" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.vp9.decoder" type="video/x-vnd.on2.vp9">
+           <Limit name="size" min="96x96" max="4096x2176" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-1036800" />
+           <Limit name="bitrate" range="1-100000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Limit name="performance-point-3840x2160" range="30-30" />
+           <Feature name="adaptive-playback" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.vp9.decoder.secure" type="video/x-vnd.on2.vp9">
+           <Limit name="size" min="96x96" max="1920x1088" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-489600" />
+           <Limit name="bitrate" range="1-40000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Feature name="adaptive-playback" />
+           <Feature name="secure-playback" required="true" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.vp8.decoder" type="video/x-vnd.on2.vp8">
+           <Limit name="size" min="96x96" max="1920x1088" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-489600" />
+           <Limit name="bitrate" range="1-40000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Feature name="adaptive-playback" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.mpeg2.decoder" type="video/mpeg2">
+           <Limit name="size" min="96x96" max="1920x1088" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-244800" />
+           <Limit name="bitrate" range="1-40000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="30-30" />
+           <Feature name="adaptive-playback" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.mpeg4.decoder" type="video/mp4v-es">
+           <Limit name="size" min="96x96" max="1920x1088" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-489600" />
+           <Limit name="bitrate" range="1-60000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-1920x1080" range="60-60" />
+           <Feature name="adaptive-playback" />
+       </MediaCodec>
+       <MediaCodec name="c2.v4l2.h263.decoder" type="video/3gpp">
+           <Limit name="size" min="96x96" max="864x480" />
+           <Limit name="alignment" value="2x2" />
+           <Limit name="block-size" value="16x16" />
+           <Limit name="blocks-per-second" range="1-48600" />
+           <Limit name="bitrate" range="1-2000000" />
+           <Limit name="concurrent-instances" max="4" />
+           <Limit name="performance-point-720x480" range="30-30" />
+           <Feature name="adaptive-playback" />
        </MediaCodec>
    </Decoders>
 </MediaCodecs>

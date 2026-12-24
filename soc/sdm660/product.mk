@@ -31,10 +31,25 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.v4l2_codec2.decode_concurrent_instances=4 \
+    ro.vendor.v4l2_codec2.decoder.small_input_buffers=true \
+    ro.vendor.v4l2_codec2.decoder.supported.h263=true \
+    ro.vendor.v4l2_codec2.decoder.supported.h264=true \
     ro.vendor.v4l2_codec2.decoder.supported.h264.secure=true \
+    ro.vendor.v4l2_codec2.decoder.supported.hevc=true \
+    ro.vendor.v4l2_codec2.decoder.supported.hevc.secure=true \
+    ro.vendor.v4l2_codec2.decoder.supported.mpeg2=true \
+    ro.vendor.v4l2_codec2.decoder.supported.mpeg4=true \
+    ro.vendor.v4l2_codec2.decoder.supported.vp8=true \
+    ro.vendor.v4l2_codec2.decoder.supported.vp9=true \
+    ro.vendor.v4l2_codec2.decoder.supported.vp9.secure=true \
+    ro.vendor.v4l2_codec2.decoder.vp9_profile0_only=true \
     ro.vendor.v4l2_codec2.encode_concurrent_instances=4 \
     ro.vendor.v4l2_codec2.encoder.output_mmap=true \
-    ro.vendor.v4l2_codec2.encoder.supported.h264=true
+    ro.vendor.v4l2_codec2.encoder.supported.h263=true \
+    ro.vendor.v4l2_codec2.encoder.supported.h264=true \
+    ro.vendor.v4l2_codec2.encoder.supported.hevc=true \
+    ro.vendor.v4l2_codec2.encoder.supported.mpeg4=true \
+    ro.vendor.v4l2_codec2.encoder.supported.vp8=true
 
 PRODUCT_VENDOR_PROPERTIES += \
     debug.stagefright.c2-poolmask=0xf50000
